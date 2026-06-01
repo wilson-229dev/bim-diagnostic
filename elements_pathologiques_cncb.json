@@ -1,0 +1,1262 @@
+{
+  "metadata": {
+    "projet": "Réhabilitation du bâtiment de la CNCB",
+    "phase": "Diagnostic traditionnel",
+    "localisation": "Cotonou, Bénin",
+    "annee": 2026,
+    "modeleBim": "Pset_DiagnosticCNCB",
+    "logicielsMentionnes": [
+      "Revit 2025",
+      "BIMcollab Zoom"
+    ],
+    "relation": "elements_pathologiques[].pathologieId référence pathologies[].id",
+    "remarque": "Les champs GUID IFC sont vides dans les fiches pathologies; les GUID sont portés par le tableau des éléments affectés."
+  },
+  "elements": [
+    {
+      "id": "EL-0ajBkYMMvFfAw_3bK45Sly",
+      "ifcGuid": "0ajBkYMMvFfAw$3bK45Sly",
+      "niveau": "RDC",
+      "typeElement": "Escalier coulé sur place: STR_ESCALIER",
+      "pathologieId": "PATH-01",
+      "ficheNumero": 1,
+      "ficheRef": "FICHE-01",
+      "pathologieLibelleCourt": "Décollements et cassures du carrelage",
+      "graviteRappel": {
+        "niveau": 2,
+        "libelle": "Moyen"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-0o9a5qXQP5aAPD17AnAwWi",
+      "ifcGuid": "0o9a5qXQP5aAPD17AnAwWi",
+      "niveau": "RDC",
+      "typeElement": "Escalier coulé sur place: STR_ESCALIER R",
+      "pathologieId": "PATH-01",
+      "ficheNumero": 1,
+      "ficheRef": "FICHE-01",
+      "pathologieLibelleCourt": "Décollements et cassures du carrelage",
+      "graviteRappel": {
+        "niveau": 2,
+        "libelle": "Moyen"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-01BQwXCF9Ate7NKjpszX3A",
+      "ifcGuid": "01BQwXCF9Ate7NKjpszX3A",
+      "niveau": "E01",
+      "typeElement": "Escalier coulé sur place: STR_ESCALIER R",
+      "pathologieId": "PATH-01",
+      "ficheNumero": 1,
+      "ficheRef": "FICHE-01",
+      "pathologieLibelleCourt": "Décollements et cassures du carrelage",
+      "graviteRappel": {
+        "niveau": 2,
+        "libelle": "Moyen"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-0HcjvA5yj1QwOsTvfF7ySZ",
+      "ifcGuid": "0HcjvA5yj1QwOsTvfF7ySZ",
+      "niveau": "E01",
+      "typeElement": "Escalier coulé sur place: Monobloc",
+      "pathologieId": "PATH-01",
+      "ficheNumero": 1,
+      "ficheRef": "FICHE-01",
+      "pathologieLibelleCourt": "Décollements et cassures du carrelage",
+      "graviteRappel": {
+        "niveau": 2,
+        "libelle": "Moyen"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-0HcjvA5yj1QwOsTvfF7yKA",
+      "ifcGuid": "0HcjvA5yj1QwOsTvfF7yKA",
+      "niveau": "E01",
+      "typeElement": "Escalier coulé sur place: Monobloc",
+      "pathologieId": "PATH-01",
+      "ficheNumero": 1,
+      "ficheRef": "FICHE-01",
+      "pathologieLibelleCourt": "Décollements et cassures du carrelage",
+      "graviteRappel": {
+        "niveau": 2,
+        "libelle": "Moyen"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-1CFHaSUGn1UOQ7Afled3G3",
+      "ifcGuid": "1CFHaSUGn1UOQ7Afled3G3",
+      "niveau": "E01",
+      "typeElement": "Mur de base: ARC_MUR",
+      "pathologieId": "PATH-03",
+      "ficheNumero": 3,
+      "ficheRef": "FICHE-03",
+      "pathologieLibelleCourt": "Ecaillage de la peinture",
+      "graviteRappel": {
+        "niveau": 2,
+        "libelle": "Moyen"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-1CFHaSUGn1UOQ7Afled3Hs",
+      "ifcGuid": "1CFHaSUGn1UOQ7Afled3Hs",
+      "niveau": "E01",
+      "typeElement": "Mur de base: ARC_MUR",
+      "pathologieId": "PATH-03",
+      "ficheNumero": 3,
+      "ficheRef": "FICHE-03",
+      "pathologieLibelleCourt": "Ecaillage de la peinture",
+      "graviteRappel": {
+        "niveau": 2,
+        "libelle": "Moyen"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-1CFHaSUGn1UOQ7Afled3HM",
+      "ifcGuid": "1CFHaSUGn1UOQ7Afled3HM",
+      "niveau": "E01",
+      "typeElement": "Mur de base: ARC_MUR",
+      "pathologieId": "PATH-03",
+      "ficheNumero": 3,
+      "ficheRef": "FICHE-03",
+      "pathologieLibelleCourt": "Ecaillage de la peinture",
+      "graviteRappel": {
+        "niveau": 2,
+        "libelle": "Moyen"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-1CFHaSUGn1UOQ7Afled3jB",
+      "ifcGuid": "1CFHaSUGn1UOQ7Afled3jB",
+      "niveau": "E01",
+      "typeElement": "Mur de base: ARC_MUR",
+      "pathologieId": "PATH-03",
+      "ficheNumero": 3,
+      "ficheRef": "FICHE-03",
+      "pathologieLibelleCourt": "Ecaillage de la peinture",
+      "graviteRappel": {
+        "niveau": 2,
+        "libelle": "Moyen"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-1CFHaSUGn1UOQ7Afled3Zn",
+      "ifcGuid": "1CFHaSUGn1UOQ7Afled3Zn",
+      "niveau": "E01",
+      "typeElement": "Mur de base: ARC_MUR",
+      "pathologieId": "PATH-03",
+      "ficheNumero": 3,
+      "ficheRef": "FICHE-03",
+      "pathologieLibelleCourt": "Ecaillage de la peinture",
+      "graviteRappel": {
+        "niveau": 2,
+        "libelle": "Moyen"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-02MB1scnrBoBBecxLpfjwE",
+      "ifcGuid": "02MB1scnrBoBBecxLpfjwE",
+      "niveau": "E01",
+      "typeElement": "Mur de base: ARC_MUR",
+      "pathologieId": "PATH-03",
+      "ficheNumero": 3,
+      "ficheRef": "FICHE-03",
+      "pathologieLibelleCourt": "Ecaillage de la peinture",
+      "graviteRappel": {
+        "niveau": 2,
+        "libelle": "Moyen"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-0yOFrAplPENeQt2dP5gzi2",
+      "ifcGuid": "0yOFrAplPENeQt2dP5gzi2",
+      "niveau": "E01",
+      "typeElement": "Mur de base: ARC_MUR",
+      "pathologieId": "PATH-03",
+      "ficheNumero": 3,
+      "ficheRef": "FICHE-03",
+      "pathologieLibelleCourt": "Ecaillage de la peinture",
+      "graviteRappel": {
+        "niveau": 2,
+        "libelle": "Moyen"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-0yOFrAplPENeQt2dP5gzvS",
+      "ifcGuid": "0yOFrAplPENeQt2dP5gzvS",
+      "niveau": "E01",
+      "typeElement": "Mur de base: ARC_MUR",
+      "pathologieId": "PATH-03",
+      "ficheNumero": 3,
+      "ficheRef": "FICHE-03",
+      "pathologieLibelleCourt": "Ecaillage de la peinture",
+      "graviteRappel": {
+        "niveau": 2,
+        "libelle": "Moyen"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-0yOFrAplPENeQt2dP5gzyx",
+      "ifcGuid": "0yOFrAplPENeQt2dP5gzyx",
+      "niveau": "E01",
+      "typeElement": "Mur de base: ARC_MUR",
+      "pathologieId": "PATH-03",
+      "ficheNumero": 3,
+      "ficheRef": "FICHE-03",
+      "pathologieLibelleCourt": "Ecaillage de la peinture",
+      "graviteRappel": {
+        "niveau": 2,
+        "libelle": "Moyen"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-0yOFrAplPENeQt2dP5gy16",
+      "ifcGuid": "0yOFrAplPENeQt2dP5gy16",
+      "niveau": "E01",
+      "typeElement": "Mur de base: ARC_MUR",
+      "pathologieId": "PATH-03",
+      "ficheNumero": 3,
+      "ficheRef": "FICHE-03",
+      "pathologieLibelleCourt": "Ecaillage de la peinture",
+      "graviteRappel": {
+        "niveau": 2,
+        "libelle": "Moyen"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-3VumlXhjn9XuTACNNKFnS_",
+      "ifcGuid": "3VumlXhjn9XuTACNNKFnS_",
+      "niveau": "E02",
+      "typeElement": "Mur de base: ARC_MUR",
+      "pathologieId": "PATH-03",
+      "ficheNumero": 3,
+      "ficheRef": "FICHE-03",
+      "pathologieLibelleCourt": "Ecaillage de la peinture",
+      "graviteRappel": {
+        "niveau": 2,
+        "libelle": "Moyen"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-3VumlXhjn9XuTACNNKFnSv",
+      "ifcGuid": "3VumlXhjn9XuTACNNKFnSv",
+      "niveau": "E02",
+      "typeElement": "Mur de base: ARC_MUR",
+      "pathologieId": "PATH-03",
+      "ficheNumero": 3,
+      "ficheRef": "FICHE-03",
+      "pathologieLibelleCourt": "Ecaillage de la peinture",
+      "graviteRappel": {
+        "niveau": 2,
+        "libelle": "Moyen"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-3VumlXhjn9XuTACNNKFnVS",
+      "ifcGuid": "3VumlXhjn9XuTACNNKFnVS",
+      "niveau": "E02",
+      "typeElement": "Mur de base: ARC_MUR",
+      "pathologieId": "PATH-03",
+      "ficheNumero": 3,
+      "ficheRef": "FICHE-03",
+      "pathologieLibelleCourt": "Ecaillage de la peinture",
+      "graviteRappel": {
+        "niveau": 2,
+        "libelle": "Moyen"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-0qy042IMD8rOx6eUZKG6Wf",
+      "ifcGuid": "0qy042IMD8rOx6eUZKG6Wf",
+      "niveau": "RDC",
+      "typeElement": "Mur de base: ARC_MUR",
+      "pathologieId": "PATH-04",
+      "ficheNumero": 4,
+      "ficheRef": "FICHE-04",
+      "pathologieLibelleCourt": "Fissures de retrait",
+      "graviteRappel": {
+        "niveau": 3,
+        "libelle": "Élevé"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-23z9H_7h97_xRuCF0HKvKf",
+      "ifcGuid": "23z9H$7h97$xRuCF0HKvKf",
+      "niveau": "RDC",
+      "typeElement": "Mur de base: ARC_MUR",
+      "pathologieId": "PATH-04",
+      "ficheNumero": 4,
+      "ficheRef": "FICHE-04",
+      "pathologieLibelleCourt": "Fissures de retrait",
+      "graviteRappel": {
+        "niveau": 3,
+        "libelle": "Élevé"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-1OhHpAW_z65gksc0teJiq4",
+      "ifcGuid": "1OhHpAW_z65gksc0teJiq4",
+      "niveau": "RDC",
+      "typeElement": "Mur de base: ARC_MUR",
+      "pathologieId": "PATH-04",
+      "ficheNumero": 4,
+      "ficheRef": "FICHE-04",
+      "pathologieLibelleCourt": "Fissures de retrait",
+      "graviteRappel": {
+        "niveau": 3,
+        "libelle": "Élevé"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-1CFHaSUGn1UOQ7Afled36O",
+      "ifcGuid": "1CFHaSUGn1UOQ7Afled36O",
+      "niveau": "E01",
+      "typeElement": "Mur de base: ARC_MUR",
+      "pathologieId": "PATH-04",
+      "ficheNumero": 4,
+      "ficheRef": "FICHE-04",
+      "pathologieLibelleCourt": "Fissures de retrait",
+      "graviteRappel": {
+        "niveau": 3,
+        "libelle": "Élevé"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-1CFHaSUGn1UOQ7Afled34m",
+      "ifcGuid": "1CFHaSUGn1UOQ7Afled34m",
+      "niveau": "E01",
+      "typeElement": "Mur de base: ARC_MUR",
+      "pathologieId": "PATH-04",
+      "ficheNumero": 4,
+      "ficheRef": "FICHE-04",
+      "pathologieLibelleCourt": "Fissures de retrait",
+      "graviteRappel": {
+        "niveau": 3,
+        "libelle": "Élevé"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-1CFHaSUGn1UOQ7Afled3T7",
+      "ifcGuid": "1CFHaSUGn1UOQ7Afled3T7",
+      "niveau": "E01",
+      "typeElement": "Mur de base: ARC_MUR",
+      "pathologieId": "PATH-04",
+      "ficheNumero": 4,
+      "ficheRef": "FICHE-04",
+      "pathologieLibelleCourt": "Fissures de retrait",
+      "graviteRappel": {
+        "niveau": 3,
+        "libelle": "Élevé"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-1CFHaSUGn1UOQ7Afled3i6",
+      "ifcGuid": "1CFHaSUGn1UOQ7Afled3i6",
+      "niveau": "E01",
+      "typeElement": "Mur de base: ARC_MUR",
+      "pathologieId": "PATH-04",
+      "ficheNumero": 4,
+      "ficheRef": "FICHE-04",
+      "pathologieLibelleCourt": "Fissures de retrait",
+      "graviteRappel": {
+        "niveau": 3,
+        "libelle": "Élevé"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-0DI3_08Ir7eQIUe5NbACjj",
+      "ifcGuid": "0DI3_08Ir7eQIUe5NbACjj",
+      "niveau": "E03",
+      "typeElement": "Mur de base: ARC_MUR",
+      "pathologieId": "PATH-04",
+      "ficheNumero": 4,
+      "ficheRef": "FICHE-04",
+      "pathologieLibelleCourt": "Fissures de retrait",
+      "graviteRappel": {
+        "niveau": 3,
+        "libelle": "Élevé"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-0DI3_08Ir7eQIUe5NbACgZ",
+      "ifcGuid": "0DI3_08Ir7eQIUe5NbACgZ",
+      "niveau": "E03",
+      "typeElement": "Mur de base: ARC_MUR",
+      "pathologieId": "PATH-04",
+      "ficheNumero": 4,
+      "ficheRef": "FICHE-04",
+      "pathologieLibelleCourt": "Fissures de retrait",
+      "graviteRappel": {
+        "niveau": 3,
+        "libelle": "Élevé"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-0DI3_08Ir7eQIUe5NbACcc",
+      "ifcGuid": "0DI3_08Ir7eQIUe5NbACcc",
+      "niveau": "E03",
+      "typeElement": "Mur de base: ARC_MUR",
+      "pathologieId": "PATH-04",
+      "ficheNumero": 4,
+      "ficheRef": "FICHE-04",
+      "pathologieLibelleCourt": "Fissures de retrait",
+      "graviteRappel": {
+        "niveau": 3,
+        "libelle": "Élevé"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-0DI3_08Ir7eQIUe5NbACZA",
+      "ifcGuid": "0DI3_08Ir7eQIUe5NbACZA",
+      "niveau": "E03",
+      "typeElement": "Mur de base: ARC_MUR",
+      "pathologieId": "PATH-04",
+      "ficheNumero": 4,
+      "ficheRef": "FICHE-04",
+      "pathologieLibelleCourt": "Fissures de retrait",
+      "graviteRappel": {
+        "niveau": 3,
+        "libelle": "Élevé"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-0DI3_08Ir7eQIUe5NbACw0",
+      "ifcGuid": "0DI3_08Ir7eQIUe5NbACw0",
+      "niveau": "E03",
+      "typeElement": "Mur de base: ARC_MUR",
+      "pathologieId": "PATH-04",
+      "ficheNumero": 4,
+      "ficheRef": "FICHE-04",
+      "pathologieLibelleCourt": "Fissures de retrait",
+      "graviteRappel": {
+        "niveau": 3,
+        "libelle": "Élevé"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-0DI3_08Ir7eQIUe5NbAC4v",
+      "ifcGuid": "0DI3_08Ir7eQIUe5NbAC4v",
+      "niveau": "E03",
+      "typeElement": "Mur de base: ARC_MUR",
+      "pathologieId": "PATH-04",
+      "ficheNumero": 4,
+      "ficheRef": "FICHE-04",
+      "pathologieLibelleCourt": "Fissures de retrait",
+      "graviteRappel": {
+        "niveau": 3,
+        "libelle": "Élevé"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-3hvi56_r51tA9aJsYr9Joh",
+      "ifcGuid": "3hvi56$r51tA9aJsYr9Joh",
+      "niveau": "E03",
+      "typeElement": "Mur de base: ARC_MUR",
+      "pathologieId": "PATH-04",
+      "ficheNumero": 4,
+      "ficheRef": "FICHE-04",
+      "pathologieLibelleCourt": "Fissures de retrait",
+      "graviteRappel": {
+        "niveau": 3,
+        "libelle": "Élevé"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-1yJvLo_FD31w4Ub55zV0zA",
+      "ifcGuid": "1yJvLo$FD31w4Ub55zV0zA",
+      "niveau": "E03",
+      "typeElement": "Mur de base: ARC_MUR",
+      "pathologieId": "PATH-04",
+      "ficheNumero": 4,
+      "ficheRef": "FICHE-04",
+      "pathologieLibelleCourt": "Fissures de retrait",
+      "graviteRappel": {
+        "niveau": 3,
+        "libelle": "Élevé"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-1u9ccpFLP2EBhNG3oIlwSF",
+      "ifcGuid": "1u9ccpFLP2EBhNG3oIlwSF",
+      "niveau": "E04",
+      "typeElement": "Mur de base: ARC_MUR",
+      "pathologieId": "PATH-04",
+      "ficheNumero": 4,
+      "ficheRef": "FICHE-04",
+      "pathologieLibelleCourt": "Fissures de retrait",
+      "graviteRappel": {
+        "niveau": 3,
+        "libelle": "Élevé"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-1u9ccpFLP2EBhNG3oIlwUu",
+      "ifcGuid": "1u9ccpFLP2EBhNG3oIlwUu",
+      "niveau": "E04",
+      "typeElement": "Mur de base: ARC_MUR",
+      "pathologieId": "PATH-04",
+      "ficheNumero": 4,
+      "ficheRef": "FICHE-04",
+      "pathologieLibelleCourt": "Fissures de retrait",
+      "graviteRappel": {
+        "niveau": 3,
+        "libelle": "Élevé"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-1u9ccpFLP2EBhNG3oIlxgJ",
+      "ifcGuid": "1u9ccpFLP2EBhNG3oIlxgJ",
+      "niveau": "E04",
+      "typeElement": "Mur de base: ARC_MUR",
+      "pathologieId": "PATH-04",
+      "ficheNumero": 4,
+      "ficheRef": "FICHE-04",
+      "pathologieLibelleCourt": "Fissures de retrait",
+      "graviteRappel": {
+        "niveau": 3,
+        "libelle": "Élevé"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-1u9ccpFLP2EBhNG3oIlxoM",
+      "ifcGuid": "1u9ccpFLP2EBhNG3oIlxoM",
+      "niveau": "E04",
+      "typeElement": "Mur de base: ARC_MUR",
+      "pathologieId": "PATH-04",
+      "ficheNumero": 4,
+      "ficheRef": "FICHE-04",
+      "pathologieLibelleCourt": "Fissures de retrait",
+      "graviteRappel": {
+        "niveau": 3,
+        "libelle": "Élevé"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-1u9ccpFLP2EBhNG3oIlwWM",
+      "ifcGuid": "1u9ccpFLP2EBhNG3oIlwWM",
+      "niveau": "E04",
+      "typeElement": "Mur de base: ARC_MUR",
+      "pathologieId": "PATH-04",
+      "ficheNumero": 4,
+      "ficheRef": "FICHE-04",
+      "pathologieLibelleCourt": "Fissures de retrait",
+      "graviteRappel": {
+        "niveau": 3,
+        "libelle": "Élevé"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-1u9ccpFLP2EBhNG3oIlu_U",
+      "ifcGuid": "1u9ccpFLP2EBhNG3oIlu_U",
+      "niveau": "E04",
+      "typeElement": "Mur de base: ARC_MUR",
+      "pathologieId": "PATH-04",
+      "ficheNumero": 4,
+      "ficheRef": "FICHE-04",
+      "pathologieLibelleCourt": "Fissures de retrait",
+      "graviteRappel": {
+        "niveau": 3,
+        "libelle": "Élevé"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-1u9ccpFLP2EBhNG3oIluDz",
+      "ifcGuid": "1u9ccpFLP2EBhNG3oIluDz",
+      "niveau": "E04",
+      "typeElement": "Mur de base: ARC_MUR",
+      "pathologieId": "PATH-04",
+      "ficheNumero": 4,
+      "ficheRef": "FICHE-04",
+      "pathologieLibelleCourt": "Fissures de retrait",
+      "graviteRappel": {
+        "niveau": 3,
+        "libelle": "Élevé"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-3hvi56_r51tA9aJsYr9HFh",
+      "ifcGuid": "3hvi56$r51tA9aJsYr9HFh",
+      "niveau": "E04",
+      "typeElement": "Mur de base: ARC_MUR",
+      "pathologieId": "PATH-04",
+      "ficheNumero": 4,
+      "ficheRef": "FICHE-04",
+      "pathologieLibelleCourt": "Fissures de retrait",
+      "graviteRappel": {
+        "niveau": 3,
+        "libelle": "Élevé"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-39o18jvmj2_Bulpb6B9NgN",
+      "ifcGuid": "39o18jvmj2$Bulpb6B9NgN",
+      "niveau": "Sous-Sol",
+      "typeElement": "Sol: STR_DALLE SOL",
+      "pathologieId": "PATH-06",
+      "ficheNumero": 6,
+      "ficheRef": "FICHE-06",
+      "pathologieLibelleCourt": "Infiltration par remontée capillaire",
+      "graviteRappel": {
+        "niveau": 3,
+        "libelle": "Élevé"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-3VumlXhjn9XuTACNNKFnSd",
+      "ifcGuid": "3VumlXhjn9XuTACNNKFnSd",
+      "niveau": "E02",
+      "typeElement": "Mur de base: ARC_MUR",
+      "pathologieId": "PATH-07",
+      "ficheNumero": 7,
+      "ficheRef": "FICHE-07",
+      "pathologieLibelleCourt": "Infiltration d'eau et moisissures",
+      "graviteRappel": {
+        "niveau": 4,
+        "libelle": "Critique"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-3VumlXhjn9XuTACNNKFnSc",
+      "ifcGuid": "3VumlXhjn9XuTACNNKFnSc",
+      "niveau": "E02",
+      "typeElement": "Mur de base: ARC_MUR",
+      "pathologieId": "PATH-07",
+      "ficheNumero": 7,
+      "ficheRef": "FICHE-07",
+      "pathologieLibelleCourt": "Infiltration d'eau et moisissures",
+      "graviteRappel": {
+        "niveau": 4,
+        "libelle": "Critique"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-3VumlXhjn9XuTACNNKFnEh",
+      "ifcGuid": "3VumlXhjn9XuTACNNKFnEh",
+      "niveau": "E02",
+      "typeElement": "Mur de base: ARC_MUR",
+      "pathologieId": "PATH-07",
+      "ficheNumero": 7,
+      "ficheRef": "FICHE-07",
+      "pathologieLibelleCourt": "Infiltration d'eau et moisissures",
+      "graviteRappel": {
+        "niveau": 4,
+        "libelle": "Critique"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-1u9ccpFLP2EBhNG3oIlucS",
+      "ifcGuid": "1u9ccpFLP2EBhNG3oIlucS",
+      "niveau": "E04",
+      "typeElement": "Mur de base: ARC_MUR",
+      "pathologieId": "PATH-07",
+      "ficheNumero": 7,
+      "ficheRef": "FICHE-07",
+      "pathologieLibelleCourt": "Infiltration d'eau et moisissures",
+      "graviteRappel": {
+        "niveau": 4,
+        "libelle": "Critique"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-1u9ccpFLP2EBhNG3oIluwr",
+      "ifcGuid": "1u9ccpFLP2EBhNG3oIluwr",
+      "niveau": "E04",
+      "typeElement": "Mur de base: ARC_MUR",
+      "pathologieId": "PATH-07",
+      "ficheNumero": 7,
+      "ficheRef": "FICHE-07",
+      "pathologieLibelleCourt": "Infiltration d'eau et moisissures",
+      "graviteRappel": {
+        "niveau": 4,
+        "libelle": "Critique"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-1XES5nYs176PR9vti62GS_",
+      "ifcGuid": "1XES5nYs176PR9vti62GS$",
+      "niveau": "E04",
+      "typeElement": "Sol: STR_DALLE PLANCHER 4",
+      "pathologieId": "PATH-07",
+      "ficheNumero": 7,
+      "ficheRef": "FICHE-07",
+      "pathologieLibelleCourt": "Infiltration d'eau et moisissures",
+      "graviteRappel": {
+        "niveau": 4,
+        "libelle": "Critique"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-1g_iUwLG13CwMOIn2pZvBk",
+      "ifcGuid": "1g_iUwLG13CwMOIn2pZvBk",
+      "niveau": "Sous-Sol",
+      "typeElement": "HM-Double-Vitrée: 110x160 (Porte)",
+      "pathologieId": "PATH-08",
+      "ficheNumero": 8,
+      "ficheRef": "FICHE-08",
+      "pathologieLibelleCourt": "Dégradation des menuiseries",
+      "graviteRappel": {
+        "niveau": 2,
+        "libelle": "Moyen"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-1g_iUwLG13CwMOIn2pZv9h",
+      "ifcGuid": "1g_iUwLG13CwMOIn2pZv9h",
+      "niveau": "Sous-Sol",
+      "typeElement": "HM-Double-Vitrée: 110x160 (Porte)",
+      "pathologieId": "PATH-08",
+      "ficheNumero": 8,
+      "ficheRef": "FICHE-08",
+      "pathologieLibelleCourt": "Dégradation des menuiseries",
+      "graviteRappel": {
+        "niveau": 2,
+        "libelle": "Moyen"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-1g_iUwLG13CwMOIn2pZvth",
+      "ifcGuid": "1g_iUwLG13CwMOIn2pZvth",
+      "niveau": "Sous-Sol",
+      "typeElement": "HM-Double-Vitrée: 110x160 (Porte)",
+      "pathologieId": "PATH-08",
+      "ficheNumero": 8,
+      "ficheRef": "FICHE-08",
+      "pathologieLibelleCourt": "Dégradation des menuiseries",
+      "graviteRappel": {
+        "niveau": 2,
+        "libelle": "Moyen"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-0eK24uBUj0zx0nrVzLdvNK",
+      "ifcGuid": "0eK24uBUj0zx0nrVzLdvNK",
+      "niveau": "RDC",
+      "typeElement": "K-LINE BANDE (Fenêtre)",
+      "pathologieId": "PATH-08",
+      "ficheNumero": 8,
+      "ficheRef": "FICHE-08",
+      "pathologieLibelleCourt": "Dégradation des menuiseries",
+      "graviteRappel": {
+        "niveau": 2,
+        "libelle": "Moyen"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-0eK24uBUj0zx0nrVzLdvMr",
+      "ifcGuid": "0eK24uBUj0zx0nrVzLdvMr",
+      "niveau": "RDC",
+      "typeElement": "K-LINE BANDE (Fenêtre)",
+      "pathologieId": "PATH-08",
+      "ficheNumero": 8,
+      "ficheRef": "FICHE-08",
+      "pathologieLibelleCourt": "Dégradation des menuiseries",
+      "graviteRappel": {
+        "niveau": 2,
+        "libelle": "Moyen"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-0eK24uBUj0zx0nrVzLdvLe",
+      "ifcGuid": "0eK24uBUj0zx0nrVzLdvLe",
+      "niveau": "RDC",
+      "typeElement": "K-LINE BANDE (Fenêtre)",
+      "pathologieId": "PATH-08",
+      "ficheNumero": 8,
+      "ficheRef": "FICHE-08",
+      "pathologieLibelleCourt": "Dégradation des menuiseries",
+      "graviteRappel": {
+        "niveau": 2,
+        "libelle": "Moyen"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-0eK24uBUj0zx0nrVzLdvRv",
+      "ifcGuid": "0eK24uBUj0zx0nrVzLdvRv",
+      "niveau": "RDC",
+      "typeElement": "K-LINE BANDE (Fenêtre)",
+      "pathologieId": "PATH-08",
+      "ficheNumero": 8,
+      "ficheRef": "FICHE-08",
+      "pathologieLibelleCourt": "Dégradation des menuiseries",
+      "graviteRappel": {
+        "niveau": 2,
+        "libelle": "Moyen"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-0eK24uBUj0zx0nrVzLdvQx",
+      "ifcGuid": "0eK24uBUj0zx0nrVzLdvQx",
+      "niveau": "RDC",
+      "typeElement": "K-LINE BANDE (Fenêtre)",
+      "pathologieId": "PATH-08",
+      "ficheNumero": 8,
+      "ficheRef": "FICHE-08",
+      "pathologieLibelleCourt": "Dégradation des menuiseries",
+      "graviteRappel": {
+        "niveau": 2,
+        "libelle": "Moyen"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-0eK24uBUj0zx0nrVzLdvPf",
+      "ifcGuid": "0eK24uBUj0zx0nrVzLdvPf",
+      "niveau": "RDC",
+      "typeElement": "K-LINE BANDE (Fenêtre)",
+      "pathologieId": "PATH-08",
+      "ficheNumero": 8,
+      "ficheRef": "FICHE-08",
+      "pathologieLibelleCourt": "Dégradation des menuiseries",
+      "graviteRappel": {
+        "niveau": 2,
+        "libelle": "Moyen"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-0HcjvA5yj1QwOsTvfF7zS3",
+      "ifcGuid": "0HcjvA5yj1QwOsTvfF7zS3",
+      "niveau": "E03",
+      "typeElement": "Plafond 600 mm x 1200 mm",
+      "pathologieId": "PATH-09",
+      "ficheNumero": 9,
+      "ficheRef": "FICHE-09",
+      "pathologieLibelleCourt": "Détérioration des faux plafonds",
+      "graviteRappel": {
+        "niveau": 1,
+        "libelle": "Faible"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-2CIE83D_f468vjUvN884A5",
+      "ifcGuid": "2CIE83D$f468vjUvN884A5",
+      "niveau": "E03",
+      "typeElement": "Plafond 600 mm x 1200 mm",
+      "pathologieId": "PATH-09",
+      "ficheNumero": 9,
+      "ficheRef": "FICHE-09",
+      "pathologieLibelleCourt": "Détérioration des faux plafonds",
+      "graviteRappel": {
+        "niveau": 1,
+        "libelle": "Faible"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-2CIE83D_f468vjUvN884AF",
+      "ifcGuid": "2CIE83D$f468vjUvN884AF",
+      "niveau": "E03",
+      "typeElement": "Plafond 600 mm x 1200 mm",
+      "pathologieId": "PATH-09",
+      "ficheNumero": 9,
+      "ficheRef": "FICHE-09",
+      "pathologieLibelleCourt": "Détérioration des faux plafonds",
+      "graviteRappel": {
+        "niveau": 1,
+        "libelle": "Faible"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-2CIE83D_f468vjUvN884At",
+      "ifcGuid": "2CIE83D$f468vjUvN884At",
+      "niveau": "E03",
+      "typeElement": "Plafond 600 mm x 1200 mm",
+      "pathologieId": "PATH-09",
+      "ficheNumero": 9,
+      "ficheRef": "FICHE-09",
+      "pathologieLibelleCourt": "Détérioration des faux plafonds",
+      "graviteRappel": {
+        "niveau": 1,
+        "libelle": "Faible"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-2CIE83D_f468vjUvN884A_",
+      "ifcGuid": "2CIE83D$f468vjUvN884A$",
+      "niveau": "E03",
+      "typeElement": "Plafond 600 mm x 1200 mm",
+      "pathologieId": "PATH-09",
+      "ficheNumero": 9,
+      "ficheRef": "FICHE-09",
+      "pathologieLibelleCourt": "Détérioration des faux plafonds",
+      "graviteRappel": {
+        "niveau": 1,
+        "libelle": "Faible"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-2CIE83D_f468vjUvN884Ag",
+      "ifcGuid": "2CIE83D$f468vjUvN884Ag",
+      "niveau": "E03",
+      "typeElement": "Plafond 600 mm x 1200 mm",
+      "pathologieId": "PATH-09",
+      "ficheNumero": 9,
+      "ficheRef": "FICHE-09",
+      "pathologieLibelleCourt": "Détérioration des faux plafonds",
+      "graviteRappel": {
+        "niveau": 1,
+        "libelle": "Faible"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-2CIE83D_f468vjUvN884DL",
+      "ifcGuid": "2CIE83D$f468vjUvN884DL",
+      "niveau": "E03",
+      "typeElement": "Plafond 600 mm x 1200 mm",
+      "pathologieId": "PATH-09",
+      "ficheNumero": 9,
+      "ficheRef": "FICHE-09",
+      "pathologieLibelleCourt": "Détérioration des faux plafonds",
+      "graviteRappel": {
+        "niveau": 1,
+        "libelle": "Faible"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-2CIE83D_f468vjUvN884D0",
+      "ifcGuid": "2CIE83D$f468vjUvN884D0",
+      "niveau": "E03",
+      "typeElement": "Plafond 600 mm x 1200 mm",
+      "pathologieId": "PATH-09",
+      "ficheNumero": 9,
+      "ficheRef": "FICHE-09",
+      "pathologieLibelleCourt": "Détérioration des faux plafonds",
+      "graviteRappel": {
+        "niveau": 1,
+        "libelle": "Faible"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-2CIE83D_f468vjUvN884D9",
+      "ifcGuid": "2CIE83D$f468vjUvN884D9",
+      "niveau": "E03",
+      "typeElement": "Plafond 600 mm x 1200 mm",
+      "pathologieId": "PATH-09",
+      "ficheNumero": 9,
+      "ficheRef": "FICHE-09",
+      "pathologieLibelleCourt": "Détérioration des faux plafonds",
+      "graviteRappel": {
+        "niveau": 1,
+        "libelle": "Faible"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-2CIE83D_f468vjUvN884Do",
+      "ifcGuid": "2CIE83D$f468vjUvN884Do",
+      "niveau": "E03",
+      "typeElement": "Plafond 600 mm x 1200 mm",
+      "pathologieId": "PATH-09",
+      "ficheNumero": 9,
+      "ficheRef": "FICHE-09",
+      "pathologieLibelleCourt": "Détérioration des faux plafonds",
+      "graviteRappel": {
+        "niveau": 1,
+        "libelle": "Faible"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-2CIE83D_f468vjUvN884Dy",
+      "ifcGuid": "2CIE83D$f468vjUvN884Dy",
+      "niveau": "E03",
+      "typeElement": "Plafond 600 mm x 1200 mm",
+      "pathologieId": "PATH-09",
+      "ficheNumero": 9,
+      "ficheRef": "FICHE-09",
+      "pathologieLibelleCourt": "Détérioration des faux plafonds",
+      "graviteRappel": {
+        "niveau": 1,
+        "libelle": "Faible"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-0eK24uBUj0zx0nrVzLduXX",
+      "ifcGuid": "0eK24uBUj0zx0nrVzLduXX",
+      "niveau": "E01",
+      "typeElement": "K-LINE BANDE (Fenêtre)",
+      "pathologieId": "PATH-10",
+      "ficheNumero": 10,
+      "ficheRef": "FICHE-10",
+      "pathologieLibelleCourt": "Rouille des supports métalliques des baies vitrées",
+      "graviteRappel": {
+        "niveau": 2,
+        "libelle": "Moyen"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-0eK24uBUj0zx0nrVzLduWr",
+      "ifcGuid": "0eK24uBUj0zx0nrVzLduWr",
+      "niveau": "E01",
+      "typeElement": "K-LINE BANDE (Fenêtre)",
+      "pathologieId": "PATH-10",
+      "ficheNumero": 10,
+      "ficheRef": "FICHE-10",
+      "pathologieLibelleCourt": "Rouille des supports métalliques des baies vitrées",
+      "graviteRappel": {
+        "niveau": 2,
+        "libelle": "Moyen"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-0eK24uBUj0zx0nrVzLdubD",
+      "ifcGuid": "0eK24uBUj0zx0nrVzLdubD",
+      "niveau": "E01",
+      "typeElement": "K-LINE BANDE (Fenêtre)",
+      "pathologieId": "PATH-10",
+      "ficheNumero": 10,
+      "ficheRef": "FICHE-10",
+      "pathologieLibelleCourt": "Rouille des supports métalliques des baies vitrées",
+      "graviteRappel": {
+        "niveau": 2,
+        "libelle": "Moyen"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-0eK24uBUj0zx0nrVzLduaD",
+      "ifcGuid": "0eK24uBUj0zx0nrVzLduaD",
+      "niveau": "E01",
+      "typeElement": "K-LINE BANDE (Fenêtre)",
+      "pathologieId": "PATH-10",
+      "ficheNumero": 10,
+      "ficheRef": "FICHE-10",
+      "pathologieLibelleCourt": "Rouille des supports métalliques des baies vitrées",
+      "graviteRappel": {
+        "niveau": 2,
+        "libelle": "Moyen"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-0eK24uBUj0zx0nrVzLduhm",
+      "ifcGuid": "0eK24uBUj0zx0nrVzLduhm",
+      "niveau": "E01",
+      "typeElement": "K-LINE BANDE (Fenêtre)",
+      "pathologieId": "PATH-10",
+      "ficheNumero": 10,
+      "ficheRef": "FICHE-10",
+      "pathologieLibelleCourt": "Rouille des supports métalliques des baies vitrées",
+      "graviteRappel": {
+        "niveau": 2,
+        "libelle": "Moyen"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-0eK24uBUj0zx0nrVzLdugc",
+      "ifcGuid": "0eK24uBUj0zx0nrVzLdugc",
+      "niveau": "E01",
+      "typeElement": "K-LINE BANDE (Fenêtre)",
+      "pathologieId": "PATH-10",
+      "ficheNumero": 10,
+      "ficheRef": "FICHE-10",
+      "pathologieLibelleCourt": "Rouille des supports métalliques des baies vitrées",
+      "graviteRappel": {
+        "niveau": 2,
+        "libelle": "Moyen"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-0eK24uBUj0zx0nrVzLduIM",
+      "ifcGuid": "0eK24uBUj0zx0nrVzLduIM",
+      "niveau": "E01",
+      "typeElement": "K-LINE BANDE (Fenêtre)",
+      "pathologieId": "PATH-10",
+      "ficheNumero": 10,
+      "ficheRef": "FICHE-10",
+      "pathologieLibelleCourt": "Rouille des supports métalliques des baies vitrées",
+      "graviteRappel": {
+        "niveau": 2,
+        "libelle": "Moyen"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-0eK24uBUj0zx0nrVzLdukf",
+      "ifcGuid": "0eK24uBUj0zx0nrVzLdukf",
+      "niveau": "E01",
+      "typeElement": "K-LINE BANDE (Fenêtre)",
+      "pathologieId": "PATH-10",
+      "ficheNumero": 10,
+      "ficheRef": "FICHE-10",
+      "pathologieLibelleCourt": "Rouille des supports métalliques des baies vitrées",
+      "graviteRappel": {
+        "niveau": 2,
+        "libelle": "Moyen"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-0ajBkYMMvFfAw_3bK45SF6",
+      "ifcGuid": "0ajBkYMMvFfAw$3bK45SF6",
+      "niveau": "E02",
+      "typeElement": "K-LINE BANDE (Fenêtre)",
+      "pathologieId": "PATH-10",
+      "ficheNumero": 10,
+      "ficheRef": "FICHE-10",
+      "pathologieLibelleCourt": "Rouille des supports métalliques des baies vitrées",
+      "graviteRappel": {
+        "niveau": 2,
+        "libelle": "Moyen"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-0ajBkYMMvFfAw_3bK45S9s",
+      "ifcGuid": "0ajBkYMMvFfAw$3bK45S9s",
+      "niveau": "E02",
+      "typeElement": "K-LINE BANDE (Fenêtre)",
+      "pathologieId": "PATH-10",
+      "ficheNumero": 10,
+      "ficheRef": "FICHE-10",
+      "pathologieLibelleCourt": "Rouille des supports métalliques des baies vitrées",
+      "graviteRappel": {
+        "niveau": 2,
+        "libelle": "Moyen"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-0ajBkYMMvFfAw_3bK45SBe",
+      "ifcGuid": "0ajBkYMMvFfAw$3bK45SBe",
+      "niveau": "E02",
+      "typeElement": "K-LINE BANDE (Fenêtre)",
+      "pathologieId": "PATH-10",
+      "ficheNumero": 10,
+      "ficheRef": "FICHE-10",
+      "pathologieLibelleCourt": "Rouille des supports métalliques des baies vitrées",
+      "graviteRappel": {
+        "niveau": 2,
+        "libelle": "Moyen"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-0ajBkYMMvFfAw_3bK45SAt",
+      "ifcGuid": "0ajBkYMMvFfAw$3bK45SAt",
+      "niveau": "E02",
+      "typeElement": "K-LINE BANDE (Fenêtre)",
+      "pathologieId": "PATH-10",
+      "ficheNumero": 10,
+      "ficheRef": "FICHE-10",
+      "pathologieLibelleCourt": "Rouille des supports métalliques des baies vitrées",
+      "graviteRappel": {
+        "niveau": 2,
+        "libelle": "Moyen"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-0ajBkYMMvFfAw_3bK45S4E",
+      "ifcGuid": "0ajBkYMMvFfAw$3bK45S4E",
+      "niveau": "E02",
+      "typeElement": "K-LINE BANDE (Fenêtre)",
+      "pathologieId": "PATH-10",
+      "ficheNumero": 10,
+      "ficheRef": "FICHE-10",
+      "pathologieLibelleCourt": "Rouille des supports métalliques des baies vitrées",
+      "graviteRappel": {
+        "niveau": 2,
+        "libelle": "Moyen"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-1g_iUwLG13CwMOIn2pZvDt",
+      "ifcGuid": "1g_iUwLG13CwMOIn2pZvDt",
+      "niveau": "E04",
+      "typeElement": "K-LINE BANDE (Fenêtre)",
+      "pathologieId": "PATH-10",
+      "ficheNumero": 10,
+      "ficheRef": "FICHE-10",
+      "pathologieLibelleCourt": "Rouille des supports métalliques des baies vitrées",
+      "graviteRappel": {
+        "niveau": 2,
+        "libelle": "Moyen"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    },
+    {
+      "id": "EL-1g_iUwLG13CwMOIn2pZvDR",
+      "ifcGuid": "1g_iUwLG13CwMOIn2pZvDR",
+      "niveau": "E04",
+      "typeElement": "K-LINE BANDE (Fenêtre)",
+      "pathologieId": "PATH-10",
+      "ficheNumero": 10,
+      "ficheRef": "FICHE-10",
+      "pathologieLibelleCourt": "Rouille des supports métalliques des baies vitrées",
+      "graviteRappel": {
+        "niveau": 2,
+        "libelle": "Moyen"
+      },
+      "source": "Elements Pathologies ifcguid.docx"
+    }
+  ]
+}

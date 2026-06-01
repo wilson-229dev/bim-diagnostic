@@ -1,0 +1,5 @@
+### [cite_start]Le scénario de vérification 100% hors-ligne[cite: 38]:
+1. Vous recevez un fichier `contrat.gkp` par clé USB ou email.
+2. [cite_start]Vous l'ouvrez dans l'application **Gankpo Suite** (sur ordinateur) ou **Gankpo Wallet** (sur téléphone), même en plein désert sans aucun réseau[cite: 45, 46, 47].
+3. [cite_start]L'application lit l'en-tête, extrait la clé publique du signataire, recalcule l'empreinte mathématique du document et vérifie la signature[cite: 42].
+4. [cite_start]L'écran affiche **"Identité Vérifiée ✅"**[cite: 43, 244]. [cite_start]Vous avez la certitude absolue que le document est authentique et n'a pas été piraté, sans qu'aucun serveur n'ait été consulté[cite: 38].

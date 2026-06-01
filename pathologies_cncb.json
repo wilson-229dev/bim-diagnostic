@@ -1,0 +1,537 @@
+{
+  "metadata": {
+    "projet": "Réhabilitation du bâtiment de la CNCB",
+    "phase": "Diagnostic traditionnel",
+    "localisation": "Cotonou, Bénin",
+    "annee": 2026,
+    "modeleBim": "Pset_DiagnosticCNCB",
+    "logicielsMentionnes": [
+      "Revit 2025",
+      "BIMcollab Zoom"
+    ],
+    "relation": "elements_pathologiques[].pathologieId référence pathologies[].id",
+    "remarque": "Les champs GUID IFC sont vides dans les fiches pathologies; les GUID sont portés par le tableau des éléments affectés."
+  },
+  "pathologies": [
+    {
+      "id": "PATH-01",
+      "ficheNumero": 1,
+      "ficheRef": "FICHE-01",
+      "titreFiche": "FICHE N°01 DÉCOLLEMENTS ET CASSURES DU CARRELAGE _ ESCALIER",
+      "typePathologie": "Décollements et cassures du carrelage_ Escalier",
+      "localisationGenerale": "Cages d'escalier_ nez de marche et contremarches, tous niveaux",
+      "codeBim": "ARC_ESC-PATH-02",
+      "categorieIfc": "IfcStair",
+      "guidIfcDansFiche": null,
+      "gravite": {
+        "niveau": 2,
+        "libelle": "Moyen",
+        "description": "Désordre stabilisé affectant le confort ou l'esthétique"
+      },
+      "codeCouleur": "#FFC000",
+      "description": "Décollements localisés accompagnés de cassures partielles observés au niveau des nez de marche des escaliers. Les carreaux présentent une adhérence insuffisante et des fractures liées au trafic piétonnier répété.",
+      "causesProbables": [
+        "Sollicitation mécanique liée au trafic piétonnier au fil du temps",
+        "Vieillissement du mortier-colle d'origine",
+        "Absence de traitement ou remplacement depuis la construction"
+      ],
+      "mesuresCuratives": [
+        "Dépose des carreaux décollés ou cassés",
+        "Reprise du support et mise en œuvre d'un mortier-colle adapté",
+        "Remplacement par des carreaux antidérapants conformes"
+      ],
+      "mesuresPreventives": [
+        "Inspection semestrielle des revêtements d'escaliers",
+        "Pose de nez de marche de protection en aluminium"
+      ],
+      "documentationPhotographique": {
+        "legende": "Cassures et décollements de carreaux au nez des marches d'escalier",
+        "imageIncluseDansDocx": true
+      },
+      "source": "10 FICHES PATHOLOGIES.docx",
+      "elementsAffectes": {
+        "nombre": 5,
+        "ifcGuids": [
+          "0ajBkYMMvFfAw$3bK45Sly",
+          "0o9a5qXQP5aAPD17AnAwWi",
+          "01BQwXCF9Ate7NKjpszX3A",
+          "0HcjvA5yj1QwOsTvfF7ySZ",
+          "0HcjvA5yj1QwOsTvfF7yKA"
+        ],
+        "note": null
+      }
+    },
+    {
+      "id": "PATH-02",
+      "ficheNumero": 2,
+      "ficheRef": "FICHE-02",
+      "titreFiche": "FICHE N°02 DÉCOLLEMENT DU CARRELAGE _FAÇADE ET TOILETTES",
+      "typePathologie": "Décollement du carrelage _Façade et toilettes",
+      "localisationGenerale": "Façades extérieures et revêtements muraux des toilettes",
+      "codeBim": "ARC_FAC-PATH-03",
+      "categorieIfc": "IfcWall",
+      "guidIfcDansFiche": null,
+      "gravite": {
+        "niveau": 2,
+        "libelle": "Moyen",
+        "description": "Désordre stabilisé affectant le confort ou l'esthétique"
+      },
+      "codeCouleur": "#FFC000",
+      "description": "Décollements généralisés des carreaux de façade et dans les toilettes. Les carreaux présentent un décollement de leur support avec risque de chute, associé à un aspect visuel dégradé révélant l'ancienneté du bâtiment.",
+      "causesProbables": [
+        "Vieillissement du mortier-colle et perte d'adhérence",
+        "Variations thermiques importantes en façade",
+        "Infiltration d'eau derrière le revêtement",
+        "Absence d'entretien depuis la construction"
+      ],
+      "mesuresCuratives": [
+        "Dépose de l'ensemble des carreaux décollés",
+        "Reprise de l'étanchéité du support avant repose",
+        "Mise en œuvre de nouveaux carreaux avec mortier-colle adapté aux contraintes thermiques"
+      ],
+      "mesuresPreventives": [
+        "Application d'un hydrofuge en surface sur les nouvelles poses",
+        "Inspection annuelle des façades pour détecter les nouveaux décollements"
+      ],
+      "documentationPhotographique": {
+        "legende": "Décollement généralisé des carreaux en façade principale et dans les toilettes",
+        "imageIncluseDansDocx": true
+      },
+      "source": "10 FICHES PATHOLOGIES.docx",
+      "elementsAffectes": {
+        "nombre": 0,
+        "ifcGuids": [],
+        "note": "Aucun GUID trouvé dans le fichier Elements Pathologies ifcguid.docx"
+      }
+    },
+    {
+      "id": "PATH-03",
+      "ficheNumero": 3,
+      "ficheRef": "FICHE-03",
+      "titreFiche": "FICHE N°03 ÉCAILLAGE DE LA PEINTURE",
+      "typePathologie": "Écaillage de la peinture",
+      "localisationGenerale": "Murs intérieurs _bureaux, couloirs et circulations, tous niveaux",
+      "codeBim": "ARC_MUR-PATH-04",
+      "categorieIfc": "IfcWall",
+      "guidIfcDansFiche": null,
+      "gravite": {
+        "niveau": 2,
+        "libelle": "Moyen",
+        "description": "Désordre stabilisé affectant le confort ou l'esthétique"
+      },
+      "codeCouleur": "#FFC000",
+      "description": "Altération généralisée des surfaces peintes des murs intérieurs se manifestant par des cloques, des décollements et des pertes de matière. L'écaillage est visible sur une grande partie des parois intérieures du bâtiment.",
+      "causesProbables": [
+        "Mauvaise préparation du support avant application de la peinture",
+        "Vieillissement du film de peinture d'origine",
+        "Présence d'humidité dans les parois favorisant le décollement",
+        "Absence de reprises de peinture depuis la construction"
+      ],
+      "mesuresCuratives": [
+        "Décapage complet des surfaces écaillées par grattage ou ponçage",
+        "Reprise et ragréage des supports endommagés",
+        "Application d'une nouvelle peinture en respectant les couches (primaire, sous-couche, finition)"
+      ],
+      "mesuresPreventives": [
+        "Utilisation de peintures microporeuses adaptées au climat tropical",
+        "Campagne de ravalement tous les 5 à 7 ans"
+      ],
+      "documentationPhotographique": {
+        "legende": "Écaillage et pertes de matière sur les murs intérieurs",
+        "imageIncluseDansDocx": true
+      },
+      "source": "10 FICHES PATHOLOGIES.docx",
+      "elementsAffectes": {
+        "nombre": 13,
+        "ifcGuids": [
+          "1CFHaSUGn1UOQ7Afled3G3",
+          "1CFHaSUGn1UOQ7Afled3Hs",
+          "1CFHaSUGn1UOQ7Afled3HM",
+          "1CFHaSUGn1UOQ7Afled3jB",
+          "1CFHaSUGn1UOQ7Afled3Zn",
+          "02MB1scnrBoBBecxLpfjwE",
+          "0yOFrAplPENeQt2dP5gzi2",
+          "0yOFrAplPENeQt2dP5gzvS",
+          "0yOFrAplPENeQt2dP5gzyx",
+          "0yOFrAplPENeQt2dP5gy16",
+          "3VumlXhjn9XuTACNNKFnS_",
+          "3VumlXhjn9XuTACNNKFnSv",
+          "3VumlXhjn9XuTACNNKFnVS"
+        ],
+        "note": null
+      }
+    },
+    {
+      "id": "PATH-04",
+      "ficheNumero": 4,
+      "ficheRef": "FICHE-04",
+      "titreFiche": "FICHE N°04 FISSURES DE RETRAIT",
+      "typePathologie": "Fissures de retrait",
+      "localisationGenerale": "Murs extérieurs et intérieurs_encadrements de fenêtres, tous niveaux",
+      "codeBim": "ARC_MUR-PATH-07",
+      "categorieIfc": "IfcWall",
+      "guidIfcDansFiche": null,
+      "gravite": {
+        "niveau": 3,
+        "libelle": "Élevé",
+        "description": "Désordre évolutif susceptible de s'aggraver à court terme"
+      },
+      "codeCouleur": "#FF6600",
+      "description": "Fissures fines superficielles verticales et diagonales observées au droit des encadrements des fenêtres et sur certains murs. Ces fissures nécessitent une surveillance régulière pour détecter toute évolution vers des lézardes.",
+      "causesProbables": [
+        "Retrait hydraulique du béton ou des mortiers d'enduits",
+        "Mauvais dosage des mortiers lors de l'exécution",
+        "Variations hygrométriques importantes (saison sèche / saison des pluies)",
+        "Concentration de contraintes aux angles des ouvertures"
+      ],
+      "mesuresCuratives": [
+        "Nettoyage et surfaçage des fissures",
+        "Colmatage au mortier de réparation adapté",
+        "Pose d'une membrane élastomère sur les zones fissurées"
+      ],
+      "mesuresPreventives": [
+        "Mise en place de fissuromètres sur les fissures évolutives",
+        "Surveillance semestrielle de l'évolution des fissures",
+        "Renforcement des encadrements d'ouvertures lors de futures interventions"
+      ],
+      "documentationPhotographique": {
+        "legende": "Fissures fines diagonales au droit des encadrements de fenêtres",
+        "imageIncluseDansDocx": true
+      },
+      "source": "10 FICHES PATHOLOGIES.docx",
+      "elementsAffectes": {
+        "nombre": 23,
+        "ifcGuids": [
+          "0qy042IMD8rOx6eUZKG6Wf",
+          "23z9H$7h97$xRuCF0HKvKf",
+          "1OhHpAW_z65gksc0teJiq4",
+          "1CFHaSUGn1UOQ7Afled36O",
+          "1CFHaSUGn1UOQ7Afled34m",
+          "1CFHaSUGn1UOQ7Afled3T7",
+          "1CFHaSUGn1UOQ7Afled3i6",
+          "0DI3_08Ir7eQIUe5NbACjj",
+          "0DI3_08Ir7eQIUe5NbACgZ",
+          "0DI3_08Ir7eQIUe5NbACcc",
+          "0DI3_08Ir7eQIUe5NbACZA",
+          "0DI3_08Ir7eQIUe5NbACw0",
+          "0DI3_08Ir7eQIUe5NbAC4v",
+          "3hvi56$r51tA9aJsYr9Joh",
+          "1yJvLo$FD31w4Ub55zV0zA",
+          "1u9ccpFLP2EBhNG3oIlwSF",
+          "1u9ccpFLP2EBhNG3oIlwUu",
+          "1u9ccpFLP2EBhNG3oIlxgJ",
+          "1u9ccpFLP2EBhNG3oIlxoM",
+          "1u9ccpFLP2EBhNG3oIlwWM",
+          "1u9ccpFLP2EBhNG3oIlu_U",
+          "1u9ccpFLP2EBhNG3oIluDz",
+          "3hvi56$r51tA9aJsYr9HFh"
+        ],
+        "note": null
+      }
+    },
+    {
+      "id": "PATH-05",
+      "ficheNumero": 5,
+      "ficheRef": "FICHE-05",
+      "titreFiche": "FICHE N°05 LÉZARDES",
+      "typePathologie": "Lézardes",
+      "localisationGenerale": "Murs extérieurs et intérieurs _zones ponctuelles, plusieurs niveaux",
+      "codeBim": "ARC_MUR-PATH-08",
+      "categorieIfc": "IfcWall",
+      "guidIfcDansFiche": null,
+      "gravite": {
+        "niveau": 3,
+        "libelle": "Élevé",
+        "description": "Désordre évolutif susceptible de s'aggraver à court terme"
+      },
+      "codeCouleur": "#FF6600",
+      "description": "Fissures ouvertes larges à trajet diagonal observées sur certains murs. Plus graves que les fissures de retrait, les lézardes peuvent indiquer des mouvements différentiels du support et nécessitent un diagnostic structurel complémentaire.",
+      "causesProbables": [
+        "Mouvements différentiels du support",
+        "Tassements localisés des fondations",
+        "Absence de joints structurels dans les zones concernées",
+        "Dilatations thermiques non compensées"
+      ],
+      "mesuresCuratives": [
+        "Diagnostic structurel complémentaire avant toute intervention",
+        "Injection de résine époxy dans les lézardes actives",
+        "Reprise des enduits et surveillance de l'évolution avec fissuromètre"
+      ],
+      "mesuresPreventives": [
+        "Mise en place de témoins de surveillance (fissuromètres ou témoins en plâtre)",
+        "Contrôle trimestriel de l'évolution en phase initiale",
+        "Vérification de l'état des fondations si les lézardes s'aggravent"
+      ],
+      "documentationPhotographique": {
+        "legende": "Lézardes diagonales ouvertes sur les murs _désordre évolutif",
+        "imageIncluseDansDocx": true
+      },
+      "source": "10 FICHES PATHOLOGIES.docx",
+      "elementsAffectes": {
+        "nombre": 0,
+        "ifcGuids": [],
+        "note": "Aucun GUID trouvé dans le fichier Elements Pathologies ifcguid.docx"
+      }
+    },
+    {
+      "id": "PATH-06",
+      "ficheNumero": 6,
+      "ficheRef": "FICHE-06",
+      "titreFiche": "FICHE N°06 INFILTRATIONS PAR REMONTÉE CAPILLAIRE",
+      "typePathologie": "Infiltrations par remontée capillaire",
+      "localisationGenerale": "Sous-sol_ pieds de murs et revêtement de sol du niveau inférieur",
+      "codeBim": "STR_DAL-PATH-09",
+      "categorieIfc": "IfcSlab",
+      "guidIfcDansFiche": null,
+      "gravite": {
+        "niveau": 3,
+        "libelle": "Élevé",
+        "description": "Désordre évolutif susceptible de s'aggraver à court terme"
+      },
+      "codeCouleur": "#FF6600",
+      "description": "Présence de traces d'humidité ascendante relevées au niveau du sous-sol, en pieds de murs et sur le revêtement de sol. Ce phénomène résulte de l'absorption capillaire de l'eau contenue dans le sol en l'absence de barrière d'étanchéité horizontale.",
+      "causesProbables": [
+        "Absence d'une barrière d'étanchéité horizontale en pied de mur",
+        "Drainage insuffisant en périphérie de l'ouvrage",
+        "Niveau de la nappe phréatique ou accumulation d'eau en sous-sol"
+      ],
+      "mesuresCuratives": [
+        "Injection de produit hydrofuge en pieds de murs (barrière chimique)",
+        "Reprise du revêtement de sol avec membrane d'étanchéité",
+        "Mise en place d'un drain périphérique si nécessaire"
+      ],
+      "mesuresPreventives": [
+        "Amélioration du drainage périphérique autour du bâtiment",
+        "Contrôle annuel de l'état des abords et de l'évacuation des eaux pluviales",
+        "Aération renforcée du sous-sol pour limiter l'humidité résiduelle"
+      ],
+      "documentationPhotographique": {
+        "legende": "Traces d'humidité ascendante en pied de mur au sous-sol",
+        "imageIncluseDansDocx": true
+      },
+      "source": "10 FICHES PATHOLOGIES.docx",
+      "elementsAffectes": {
+        "nombre": 1,
+        "ifcGuids": [
+          "39o18jvmj2$Bulpb6B9NgN"
+        ],
+        "note": null
+      }
+    },
+    {
+      "id": "PATH-07",
+      "ficheNumero": 7,
+      "ficheRef": "FICHE-07",
+      "titreFiche": "FICHE N°07 INFILTRATIONS D'EAU ET MOISISSURES",
+      "typePathologie": "Infiltrations d'eau et moisissures",
+      "localisationGenerale": "Murs intérieurs_parois proches des ouvertures et zones humides, plusieurs niveaux",
+      "codeBim": "ARC_MUR-PATH-10",
+      "categorieIfc": "IfcWall",
+      "guidIfcDansFiche": null,
+      "gravite": {
+        "niveau": 4,
+        "libelle": "Critique",
+        "description": "Risque immédiat pour la sécurité et la salubrité des occupants"
+      },
+      "codeCouleur": "#FF0000",
+      "description": "Présence de taches d'humidité persistante accompagnées de développements de moisissures sur plusieurs parois intérieures. Ce désordre constitue le plus critique du bâtiment en raison de son caractère évolutif, de son impact sur la salubrité des espaces et de ses effets potentiels sur la santé des occupants.",
+      "causesProbables": [
+        "Défauts d'étanchéité des parois extérieures et de la toiture",
+        "Mauvaise ventilation des locaux favorisant la condensation",
+        "Défaillance de l'étanchéité au niveau des menuiseries",
+        "Présence persistante d'humidité sans séchage suffisant"
+      ],
+      "mesuresCuratives": [
+        "Traitement fongicide des parois affectées par les moisissures",
+        "Reprise des revêtements de façade et des joints d'étanchéité",
+        "Installation d'un système de Ventilation Mécanique Contrôlée (VMC)",
+        "Assèchement des zones humides avant toute reprise des finitions"
+      ],
+      "mesuresPreventives": [
+        "Contrôle régulier de l'étanchéité des façades et toitures",
+        "Maintien d'une ventilation suffisante dans tous les locaux",
+        "Inspection semestrielle des zones à risque (jonctions mur-plancher, pourtours des baies)"
+      ],
+      "documentationPhotographique": {
+        "legende": "Taches d'humidité et développement de moisissures sur les parois intérieures",
+        "imageIncluseDansDocx": true
+      },
+      "source": "10 FICHES PATHOLOGIES.docx",
+      "elementsAffectes": {
+        "nombre": 6,
+        "ifcGuids": [
+          "3VumlXhjn9XuTACNNKFnSd",
+          "3VumlXhjn9XuTACNNKFnSc",
+          "3VumlXhjn9XuTACNNKFnEh",
+          "1u9ccpFLP2EBhNG3oIlucS",
+          "1u9ccpFLP2EBhNG3oIluwr",
+          "1XES5nYs176PR9vti62GS$"
+        ],
+        "note": null
+      }
+    },
+    {
+      "id": "PATH-08",
+      "ficheNumero": 8,
+      "ficheRef": "FICHE-08",
+      "titreFiche": "FICHE N°08 DÉGRADATION DES MENUISERIES",
+      "typePathologie": "Dégradation des menuiseries",
+      "localisationGenerale": "Portes intérieures en bois_ensemble des niveaux",
+      "codeBim": "ARC_POR-PATH-05",
+      "categorieIfc": "IfcDoor",
+      "guidIfcDansFiche": null,
+      "gravite": {
+        "niveau": 2,
+        "libelle": "Moyen",
+        "description": "Désordre stabilisé affectant le confort ou l'esthétique"
+      },
+      "codeCouleur": "#FFC000",
+      "description": "Vieillissement généralisé des portes en bois se manifestant par des serrureries défaillantes ou inexistantes, des problèmes de fermeture et des zones de pourrissement localisées. La majorité des portes sont non fonctionnelles.",
+      "causesProbables": [
+        "Ancienneté des menuiseries sans remplacement depuis la construction",
+        "Absence de traitement protecteur du bois contre l'humidité",
+        "Usure mécanique liée à l'utilisation intensive sur plusieurs décennies"
+      ],
+      "mesuresCuratives": [
+        "Remplacement des serrureries défaillantes",
+        "Traitement fongicide des parties en bois dégradées",
+        "Remplacement des portes dont la dégradation est irréversible"
+      ],
+      "mesuresPreventives": [
+        "Application régulière de vernis ou peinture de protection sur les boiseries",
+        "Inspection annuelle du bon fonctionnement des quincailleries"
+      ],
+      "documentationPhotographique": {
+        "legende": "Dégradation des portes intérieures en bois_serrureries défaillantes et zones de pourrissement",
+        "imageIncluseDansDocx": true
+      },
+      "source": "10 FICHES PATHOLOGIES.docx",
+      "elementsAffectes": {
+        "nombre": 9,
+        "ifcGuids": [
+          "1g_iUwLG13CwMOIn2pZvBk",
+          "1g_iUwLG13CwMOIn2pZv9h",
+          "1g_iUwLG13CwMOIn2pZvth",
+          "0eK24uBUj0zx0nrVzLdvNK",
+          "0eK24uBUj0zx0nrVzLdvMr",
+          "0eK24uBUj0zx0nrVzLdvLe",
+          "0eK24uBUj0zx0nrVzLdvRv",
+          "0eK24uBUj0zx0nrVzLdvQx",
+          "0eK24uBUj0zx0nrVzLdvPf"
+        ],
+        "note": null
+      }
+    },
+    {
+      "id": "PATH-09",
+      "ficheNumero": 9,
+      "ficheRef": "FICHE-09",
+      "titreFiche": "FICHE N°09 DÉTÉRIORATION DES FAUX PLAFONDS",
+      "typePathologie": "Détérioration des faux plafonds",
+      "localisationGenerale": "Ensemble des niveaux_zones de bureaux et couloirs",
+      "codeBim": "ARC_PLF-PATH-01",
+      "categorieIfc": "IfcCovering",
+      "guidIfcDansFiche": null,
+      "gravite": {
+        "niveau": 1,
+        "libelle": "Faible",
+        "description": "Vieillissement courant sans effet fonctionnel immédiat"
+      },
+      "codeCouleur": "#00B050",
+      "description": "Dégradations localisées des faux plafonds se manifestant par de petites ouvertures et des décollements de matière. L'état général est acceptable malgré un vieillissement visible sur l'ensemble des niveaux.",
+      "causesProbables": [
+        "Vieillissement naturel des matériaux",
+        "Humidité provenant de la toiture ou des réseaux",
+        "Absence de programme d'entretien depuis la construction"
+      ],
+      "mesuresCuratives": [
+        "Remplacement des dalles de faux plafond endommagées ou décollées",
+        "Vérification et reprise des suspentes défaillantes"
+      ],
+      "mesuresPreventives": [
+        "Inspection annuelle des faux plafonds",
+        "Traitement des sources d'humidité en amont (toiture, réseaux)"
+      ],
+      "documentationPhotographique": {
+        "legende": "Dégradation localisée des faux plafonds décollement de matière",
+        "imageIncluseDansDocx": true
+      },
+      "source": "10 FICHES PATHOLOGIES.docx",
+      "elementsAffectes": {
+        "nombre": 11,
+        "ifcGuids": [
+          "0HcjvA5yj1QwOsTvfF7zS3",
+          "2CIE83D$f468vjUvN884A5",
+          "2CIE83D$f468vjUvN884AF",
+          "2CIE83D$f468vjUvN884At",
+          "2CIE83D$f468vjUvN884A$",
+          "2CIE83D$f468vjUvN884Ag",
+          "2CIE83D$f468vjUvN884DL",
+          "2CIE83D$f468vjUvN884D0",
+          "2CIE83D$f468vjUvN884D9",
+          "2CIE83D$f468vjUvN884Do",
+          "2CIE83D$f468vjUvN884Dy"
+        ],
+        "note": null
+      }
+    },
+    {
+      "id": "PATH-10",
+      "ficheNumero": 10,
+      "ficheRef": "FICHE-10",
+      "titreFiche": "FICHE N°10 ROUILLE DES SUPPORTS MÉTALLIQUES DES BAIES VITRÉES",
+      "typePathologie": "Rouille des supports métalliques des baies vitrées",
+      "localisationGenerale": "Façades_ châssis et supports métalliques des baies vitrées, tous niveaux",
+      "codeBim": "ARC_FEN-PATH-06",
+      "categorieIfc": "IfcWindow",
+      "guidIfcDansFiche": null,
+      "gravite": {
+        "niveau": 2,
+        "libelle": "Moyen",
+        "description": "Désordre stabilisé affectant le confort ou l'esthétique"
+      },
+      "codeCouleur": "#FFC000",
+      "description": "Présence de dépôts caractéristiques de l'oxydation du métal visibles sur les supports métalliques des baies vitrées. La corrosion se manifeste par des traces de rouille superficielles sur les profils en acier exposés à l'humidité.",
+      "causesProbables": [
+        "Exposition prolongée à l'humidité ambiante (climat côtier de Cotonou)",
+        "Absence de traitement anticorrosion lors de la pose initiale",
+        "Dégradation des joints d'étanchéité favorisant les infiltrations"
+      ],
+      "mesuresCuratives": [
+        "Décapage mécanique des zones corrodées (brossage ou meulage)",
+        "Application d'un primaire antirouille",
+        "Application d'une peinture de finition adaptée aux métaux en milieu tropical"
+      ],
+      "mesuresPreventives": [
+        "Traitement anticorrosion tous les 3 à 5 ans",
+        "Vérification et remplacement des joints d'étanchéité des baies"
+      ],
+      "documentationPhotographique": {
+        "legende": "Dépôts de rouille sur les supports métalliques des baies vitrées",
+        "imageIncluseDansDocx": true
+      },
+      "source": "10 FICHES PATHOLOGIES.docx",
+      "elementsAffectes": {
+        "nombre": 15,
+        "ifcGuids": [
+          "0eK24uBUj0zx0nrVzLduXX",
+          "0eK24uBUj0zx0nrVzLduWr",
+          "0eK24uBUj0zx0nrVzLdubD",
+          "0eK24uBUj0zx0nrVzLduaD",
+          "0eK24uBUj0zx0nrVzLduhm",
+          "0eK24uBUj0zx0nrVzLdugc",
+          "0eK24uBUj0zx0nrVzLduIM",
+          "0eK24uBUj0zx0nrVzLdukf",
+          "0ajBkYMMvFfAw$3bK45SF6",
+          "0ajBkYMMvFfAw$3bK45S9s",
+          "0ajBkYMMvFfAw$3bK45SBe",
+          "0ajBkYMMvFfAw$3bK45SAt",
+          "0ajBkYMMvFfAw$3bK45S4E",
+          "1g_iUwLG13CwMOIn2pZvDt",
+          "1g_iUwLG13CwMOIn2pZvDR"
+        ],
+        "note": null
+      }
+    }
+  ]
+}
