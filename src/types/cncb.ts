@@ -37,6 +37,7 @@ export type CncbPathology = {
     legende?: string;
     imageIncluseDansDocx?: boolean;
   };
+  imagePath?: string;
   source: string;
   elementsAffectes: {
     nombre: number;

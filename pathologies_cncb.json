@@ -48,6 +48,7 @@
         "legende": "Cassures et décollements de carreaux au nez des marches d'escalier",
         "imageIncluseDansDocx": true
       },
+      "imagePath": "/images/images1.jpg",
       "source": "10 FICHES PATHOLOGIES.docx",
       "elementsAffectes": {
         "nombre": 5,
@@ -97,6 +98,7 @@
         "legende": "Décollement généralisé des carreaux en façade principale et dans les toilettes",
         "imageIncluseDansDocx": true
       },
+      "imagePath": "/images/images2.jpg",
       "source": "10 FICHES PATHOLOGIES.docx",
       "elementsAffectes": {
         "nombre": 0,
@@ -140,6 +142,7 @@
         "legende": "Écaillage et pertes de matière sur les murs intérieurs",
         "imageIncluseDansDocx": true
       },
+      "imagePath": "/images/images3.jpg",
       "source": "10 FICHES PATHOLOGIES.docx",
       "elementsAffectes": {
         "nombre": 13,
@@ -198,6 +201,7 @@
         "legende": "Fissures fines diagonales au droit des encadrements de fenêtres",
         "imageIncluseDansDocx": true
       },
+      "imagePath": "/images/images4.jpg",
       "source": "10 FICHES PATHOLOGIES.docx",
       "elementsAffectes": {
         "nombre": 23,
@@ -217,7 +221,7 @@
           "0DI3_08Ir7eQIUe5NbAC4v",
           "3hvi56$r51tA9aJsYr9Joh",
           "1yJvLo$FD31w4Ub55zV0zA",
-          "1u9ccpFLP2EBhNG3oIlwSF",
+          "1u9ccpFLP2EBhNG3olIwSF",
           "1u9ccpFLP2EBhNG3oIlwUu",
           "1u9ccpFLP2EBhNG3oIlxgJ",
           "1u9ccpFLP2EBhNG3oIlxoM",
@@ -266,6 +270,7 @@
         "legende": "Lézardes diagonales ouvertes sur les murs _désordre évolutif",
         "imageIncluseDansDocx": true
       },
+      "imagePath": "/images/images5.png",
       "source": "10 FICHES PATHOLOGIES.docx",
       "elementsAffectes": {
         "nombre": 0,
@@ -309,6 +314,7 @@
         "legende": "Traces d'humidité ascendante en pied de mur au sous-sol",
         "imageIncluseDansDocx": true
       },
+      "imagePath": "/images/images6.jpg",
       "source": "10 FICHES PATHOLOGIES.docx",
       "elementsAffectes": {
         "nombre": 1,
@@ -356,6 +362,7 @@
         "legende": "Taches d'humidité et développement de moisissures sur les parois intérieures",
         "imageIncluseDansDocx": true
       },
+      "imagePath": "/images/images7.jpg",
       "source": "10 FICHES PATHOLOGIES.docx",
       "elementsAffectes": {
         "nombre": 6,
@@ -405,6 +412,7 @@
         "legende": "Dégradation des portes intérieures en bois_serrureries défaillantes et zones de pourrissement",
         "imageIncluseDansDocx": true
       },
+      "imagePath": "/images/images8.jpg",
       "source": "10 FICHES PATHOLOGIES.docx",
       "elementsAffectes": {
         "nombre": 9,
@@ -456,6 +464,7 @@
         "legende": "Dégradation localisée des faux plafonds décollement de matière",
         "imageIncluseDansDocx": true
       },
+      "imagePath": "/images/images9.jpg",
       "source": "10 FICHES PATHOLOGIES.docx",
       "elementsAffectes": {
         "nombre": 11,
@@ -531,7 +540,8 @@
           "1g_iUwLG13CwMOIn2pZvDR"
         ],
         "note": null
-      }
+      },
+      "imagePath": "/images/images10.jpg"
     }
   ]
 }
