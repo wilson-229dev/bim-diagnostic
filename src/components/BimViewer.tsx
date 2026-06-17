@@ -8,9 +8,11 @@ import {
   Loader2,
   MousePointer2,
   RotateCcw,
+  Scissors,
 } from "lucide-react";
 import type { ReactNode } from "react";
 import { useCallback, useEffect, useRef, useState } from "react";
+import * as THREE from "three";
 
 import { Button } from "@/components/ui/button";
 import {
@@ -41,10 +43,14 @@ export function BimViewer() {
   const contextRef = useRef<IfcViewerContext | null>(null);
   const modelRef = useRef<LoadedIfcModel | null>(null);
   const ifcInputRef = useRef<HTMLInputElement | null>(null);
+  const sectionPlaneRef = useRef<THREE.Plane | null>(null);
   const [isDragging, setIsDragging] = useState(false);
   const [selectedObject, setSelectedObject] = useState<SelectedIfcObject | null>(null);
   const [diagnosticColoring, setDiagnosticColoring] = useState<DiagnosticColoringResult | null>(null);
-  const [selectionMessage, setSelectionMessage] = useState("Cliquez un objet du modele pour extraire son GUID IFC.");
+  const [selectionMessage, setSelectionMessage] = useState("Cliquez un élément de la maquette pour lire son IfcGUID et son diagnostic.");
+  const [sectionRange, setSectionRange] = useState<{ min: number; max: number } | null>(null);
+  const [sectionEnabled, setSectionEnabled] = useState(false);
+  const [sectionHeight, setSectionHeight] = useState(0);
 
   const {
     ifcStatus,
@@ -58,6 +64,35 @@ export function BimViewer() {
     setIfcError,
     resetIfc,
   } = useViewerStore();
+
+  const applySection = useCallback((enabled: boolean, height: number) => {
+    const renderer = contextRef.current?.world.renderer?.three;
+
+    if (!renderer) {
+      return;
+    }
+
+    if (!enabled) {
+      renderer.clippingPlanes = [];
+      return;
+    }
+
+    if (!sectionPlaneRef.current) {
+      sectionPlaneRef.current = new THREE.Plane(new THREE.Vector3(0, -1, 0), height);
+    } else {
+      sectionPlaneRef.current.normal.set(0, -1, 0);
+      sectionPlaneRef.current.constant = height;
+    }
+
+    renderer.clippingPlanes = [sectionPlaneRef.current];
+  }, []);
+
+  const resetSection = useCallback(() => {
+    setSectionEnabled(false);
+    setSectionRange(null);
+    sectionPlaneRef.current = null;
+    applySection(false, 0);
+  }, [applySection]);
 
   useEffect(() => {
     let cancelled = false;
@@ -94,7 +129,7 @@ export function BimViewer() {
       resetIfc();
       setSelectedObject(null);
       setDiagnosticColoring(null);
-      setSelectionMessage("Cliquez un objet du modele pour extraire son GUID IFC.");
+      setSelectionMessage("Cliquez un élément de la maquette pour lire son IfcGUID et son diagnostic.");
     };
   }, [resetIfc, setIfcError, setIfcStatus]);
 
@@ -118,12 +153,19 @@ export function BimViewer() {
         modelRef.current = null;
         setSelectedObject(null);
         setDiagnosticColoring(null);
-        setSelectionMessage("Cliquez un objet du modele pour extraire son GUID IFC.");
+        resetSection();
+        setSelectionMessage("Cliquez un élément de la maquette pour lire son IfcGUID et son diagnostic.");
 
         const loadedModel = await loadIfcModel(context, file);
         modelRef.current = loadedModel;
         const coloring = await colorIfcDiagnosticZones(loadedModel.model);
         setDiagnosticColoring(coloring);
+
+        const box = loadedModel.model.box;
+        if (box && Number.isFinite(box.min.y) && Number.isFinite(box.max.y)) {
+          setSectionRange({ min: box.min.y, max: box.max.y });
+          setSectionHeight(box.max.y);
+        }
 
         setIfcLoaded({
           fileName: file.name,
@@ -135,11 +177,28 @@ export function BimViewer() {
       } catch (loadError) {
         setSelectedObject(null);
         setDiagnosticColoring(null);
-        setSelectionMessage("Cliquez un objet du modele pour extraire son GUID IFC.");
+        resetSection();
+        setSelectionMessage("Cliquez un élément de la maquette pour lire son IfcGUID et son diagnostic.");
         setIfcError(readErrorMessage(loadError));
       }
     },
-    [setIfcError, setIfcLoaded, setIfcStatus],
+    [resetSection, setIfcError, setIfcLoaded, setIfcStatus],
+  );
+
+  const toggleSection = useCallback(() => {
+    setSectionEnabled((prev) => {
+      const next = !prev;
+      applySection(next, sectionHeight);
+      return next;
+    });
+  }, [applySection, sectionHeight]);
+
+  const handleSectionHeightChange = useCallback(
+    (value: number) => {
+      setSectionHeight(value);
+      applySection(sectionEnabled, value);
+    },
+    [applySection, sectionEnabled],
   );
 
   const openIfcPicker = useCallback(() => {
@@ -175,18 +234,18 @@ export function BimViewer() {
       }
 
       try {
-        setSelectionMessage("Recherche de l'objet IFC...");
+        setSelectionMessage("Lecture de l'élément IFC…");
         const selection = await selectIfcObjectAtPoint(context, point, restoreDiagnosticColors);
         setSelectedObject(selection);
 
         if (!selection) {
-          setSelectionMessage("Aucun objet IFC detecte a cet emplacement.");
+          setSelectionMessage("Aucun élément IFC détecté à cet emplacement.");
           return;
         }
 
-        setSelectionMessage("Objet IFC selectionne.");
+        setSelectionMessage("Élément IFC sélectionné.");
       } catch (selectionError) {
-        setSelectionMessage("Erreur pendant la selection IFC.");
+        setSelectionMessage("Erreur lors de la sélection IFC.");
         setIfcError(readErrorMessage(selectionError));
       }
     },
@@ -219,7 +278,7 @@ export function BimViewer() {
     const context = contextRef.current;
 
     setSelectedObject(null);
-    setSelectionMessage("Cliquez un objet du modele pour extraire son GUID IFC.");
+    setSelectionMessage("Cliquez un élément de la maquette pour lire son IfcGUID et son diagnostic.");
 
     if (context) {
       void clearIfcSelection(context, restoreDiagnosticColors);
@@ -254,12 +313,27 @@ export function BimViewer() {
               <Box className="size-5" aria-hidden />
             </div>
             <div className="min-w-0">
-              <p className="truncate text-sm font-semibold leading-tight">Gloria BIM Diagnostic Viewer</p>
-              <p className="truncate text-xs text-[#607067]">{ifcFileName}</p>
+              <p className="truncate text-sm font-semibold leading-tight">Visualiseur de Diagnostic BIM</p>
+              <p className="truncate text-xs text-[#607067]">{ifcFileName ?? "Maquette IFC"}</p>
             </div>
           </div>
 
           <div className="flex items-center gap-2">
+            <Button
+              className={`h-9 gap-2 rounded-md border px-3 ${
+                sectionEnabled
+                  ? "border-[#263d35] bg-[#263d35] text-[#f3f5ef] hover:bg-[#1b2d27]"
+                  : "border-[#20362d]/20 bg-[#f7f8f3] text-[#263d35] hover:bg-[#e7ece5]"
+              }`}
+              disabled={!sectionRange}
+              onClick={toggleSection}
+              type="button"
+              variant="outline"
+              aria-pressed={sectionEnabled}
+            >
+              <Scissors className="size-4" aria-hidden />
+              <span className="hidden sm:inline">Plan de coupe</span>
+            </Button>
             <Button
               className="h-9 gap-2 rounded-md border-[#20362d]/20 bg-[#f7f8f3] px-3 text-[#263d35] hover:bg-[#e7ece5]"
               onClick={openIfcPicker}
@@ -267,7 +341,7 @@ export function BimViewer() {
               variant="outline"
             >
               <FileUp className="size-4" aria-hidden />
-              <span className="hidden sm:inline">Changer de modele</span>
+              <span className="hidden sm:inline">Charger une autre maquette</span>
             </Button>
             <Button
               className="size-9 rounded-md border-[#20362d]/20 bg-[#f7f8f3] text-[#263d35] hover:bg-[#e7ece5]"
@@ -275,12 +349,37 @@ export function BimViewer() {
               size="icon"
               type="button"
               variant="outline"
-              aria-label="Reinitialiser la camera"
+              aria-label="Réinitialiser la vue caméra"
             >
               <RotateCcw className="size-4" aria-hidden />
             </Button>
           </div>
         </header>
+      ) : null}
+
+      {/* Panneau de coupe : curseur pour abaisser le plan et voir l'interieur */}
+      {isLoaded && sectionEnabled && sectionRange ? (
+        <div className="absolute right-4 top-20 z-10 w-72 rounded-md border border-[#20362d]/15 bg-[#f7f8f3]/95 p-3 text-xs shadow-sm backdrop-blur md:right-6">
+          <div className="flex items-center justify-between gap-2">
+            <div className="flex min-w-0 items-center gap-2">
+              <Scissors className="size-4 shrink-0 text-[#263d35]" aria-hidden />
+              <p className="truncate font-semibold text-[#263d35]">Plan de coupe horizontal</p>
+            </div>
+            <span className="shrink-0 font-mono text-[#607067]">Z = {sectionHeight.toFixed(2)} m</span>
+          </div>
+          <input
+            className="mt-3 w-full accent-[#263d35]"
+            type="range"
+            min={sectionRange.min}
+            max={sectionRange.max}
+            step={(sectionRange.max - sectionRange.min) / 200 || 0.01}
+            value={sectionHeight}
+            onChange={(event) => handleSectionHeightChange(Number(event.target.value))}
+          />
+          <p className="mt-2 leading-5 text-[#607067]">
+            Abaissez le plan de coupe pour masquer les niveaux supérieurs et inspecter l&apos;intérieur.
+          </p>
+        </div>
       ) : null}
 
       <section
@@ -323,7 +422,7 @@ export function BimViewer() {
         {isDragging && !isLoaded ? (
           <div className="pointer-events-none absolute inset-0 z-20 grid place-items-center bg-[#263d35]/15 backdrop-blur-sm">
             <div className="rounded-xl border-2 border-dashed border-[#263d35]/40 bg-[#f7f8f3] px-8 py-6 text-sm font-semibold text-[#263d35] shadow-sm">
-              Deposez le fichier IFC
+              Déposez la maquette IFC
             </div>
           </div>
         ) : null}
@@ -333,9 +432,9 @@ export function BimViewer() {
       {isLoaded ? (
         <footer className="absolute bottom-4 left-4 right-4 z-10 grid gap-2 md:left-6 md:right-auto md:w-[420px]">
           <div className="grid grid-cols-3 overflow-hidden rounded-md border border-[#20362d]/15 bg-[#f7f8f3]/90 text-xs shadow-sm backdrop-blur">
-            <Metric label="Entites" value={ifcEntityCount} />
-            <Metric label="Categories" value={ifcCategoryCount} />
-            <Metric label="GUIDs IFC" value={ifcGuidCount} />
+            <Metric label="Éléments" value={ifcEntityCount} />
+            <Metric label="Catégories IFC" value={ifcCategoryCount} />
+            <Metric label="IfcGUID" value={ifcGuidCount} />
           </div>
           {diagnosticColoring ? <DiagnosticColorLegend coloring={diagnosticColoring} /> : null}
           <SelectionSummary
@@ -385,14 +484,17 @@ function UploadPanel({
         )}
       </div>
 
-      <h1 className="mt-5 text-lg font-semibold text-[#1b2d27]">Gloria BIM Diagnostic Viewer</h1>
+      <h1 className="mt-5 text-lg font-semibold text-[#1b2d27]">Visualiseur de Diagnostic BIM</h1>
+      <p className="mt-1 text-xs font-medium uppercase tracking-wide text-[#90a097]">
+        Maquette IFC — Ex-CNCB
+      </p>
 
-      <p className="mt-2 text-sm leading-6 text-[#607067]">
+      <p className="mt-3 text-sm leading-6 text-[#607067]">
         {isLoading
-          ? "Chargement du modele IFC en cours, veuillez patienter..."
+          ? "Conversion de la maquette IFC en cours, veuillez patienter…"
           : isInitializing
-            ? "Initialisation du moteur 3D..."
-            : "Chargez un fichier IFC pour visualiser le modele et ses zones a pathologies."}
+            ? "Initialisation du moteur de rendu IFC…"
+            : "Chargez la maquette IFC pour visualiser le bâtiment et ses pathologies par niveau de gravité."}
       </p>
 
       <Button
@@ -406,12 +508,12 @@ function UploadPanel({
         ) : (
           <FileUp className="size-4" aria-hidden />
         )}
-        {isLoading ? "Chargement..." : isError ? "Choisir un autre fichier IFC" : "Choisir un fichier IFC"}
+        {isLoading ? "Chargement…" : isError ? "Charger une autre maquette IFC" : "Charger la maquette IFC"}
       </Button>
 
       {!isLoading ? (
         <p className="mt-3 text-xs text-[#90a097]">
-          Format .ifc &mdash; ou glissez-deposez le fichier ici
+          Format IFC (.ifc) &mdash; glisser-déposer accepté
         </p>
       ) : null}
 
@@ -440,22 +542,22 @@ function DiagnosticColorLegend({ coloring }: { coloring: DiagnosticColoringResul
       <div className="flex items-center justify-between gap-3">
         <div className="flex min-w-0 items-center gap-2">
           <AlertCircle className="size-4 shrink-0 text-[#263d35]" aria-hidden />
-          <p className="truncate font-semibold text-[#263d35]">Zones a pathologies</p>
+          <p className="truncate font-semibold text-[#263d35]">Pathologies par niveau de gravité</p>
         </div>
         <p className="shrink-0 text-[#607067]">
-          {coloring.matched.toLocaleString("fr-FR")} / {coloring.expected.toLocaleString("fr-FR")}
+          {coloring.matched.toLocaleString("fr-FR")} / {coloring.expected.toLocaleString("fr-FR")} localisés
         </p>
       </div>
       <div className="mt-3 grid grid-cols-2 gap-2">
-        <LegendItem color="#7f1d1d" label="Critique" value={coloring.critical} />
-        <LegendItem color="#d92d20" label="Elevee" value={coloring.high} />
-        <LegendItem color="#f59e0b" label="Moyenne" value={coloring.medium} />
-        <LegendItem color="#16a34a" label="Faible" value={coloring.low} />
-        <LegendItem color="#7c3aed" label="Non classee" value={coloring.unknown} />
+        <LegendItem color="#f50a0a" label="4 · Critique" value={coloring.critical} />
+        <LegendItem color="#f7ba0a" label="3 · Élevé" value={coloring.high} />
+        <LegendItem color="#fffe95" label="2 · Moyen" value={coloring.medium} />
+        <LegendItem color="#16a34a" label="1 · Faible" value={coloring.low} />
+        <LegendItem color="#7c3aed" label="Non classé" value={coloring.unknown} />
       </div>
       {coloring.unmatched > 0 ? (
         <p className="mt-2 text-[#8a5a1f]">
-          {coloring.unmatched.toLocaleString("fr-FR")} GUID(s) du JSON non retrouves dans le modele charge.
+          {coloring.unmatched.toLocaleString("fr-FR")} élément(s) du registre non localisé(s) dans la maquette chargée.
         </p>
       ) : null}
     </div>
@@ -489,7 +591,7 @@ function SelectionSummary({
       <div className="flex items-center justify-between gap-3">
         <div className="flex min-w-0 items-center gap-2">
           <MousePointer2 className="size-4 shrink-0 text-[#263d35]" aria-hidden />
-          <p className="truncate font-semibold text-[#263d35]">Selection IFC</p>
+          <p className="truncate font-semibold text-[#263d35]">Élément sélectionné</p>
         </div>
         {selectedObject ? (
           <button className="shrink-0 text-[#607067] hover:text-[#263d35]" onClick={onClear} type="button">
@@ -499,9 +601,9 @@ function SelectionSummary({
       </div>
       {selectedObject ? (
         <div className="mt-3 grid gap-2">
-          <Field label="GUID" value={selectedObject.guid ?? "Non disponible"} mono />
-          <Field label="Nom" value={selectedObject.name ?? "Non renseigne"} />
-          <Field label="Categorie" value={selectedObject.category ?? "Non renseignee"} />
+          <Field label="IfcGUID" value={selectedObject.guid ?? "Non disponible"} mono />
+          <Field label="Désignation" value={selectedObject.name ?? "Non renseignée"} />
+          <Field label="Catégorie IFC" value={selectedObject.category ?? "Non renseignée"} />
           {cncbDiagnostic ? (
             <div className="border-t border-[#20362d]/10 pt-2">
               <p className="font-semibold text-[#263d35]">{cncbDiagnostic.pathology.ficheRef}</p>
@@ -513,7 +615,7 @@ function SelectionSummary({
                 variant="outline"
               >
                 <FileText className="size-4" aria-hidden />
-                Voir detail
+                Voir la fiche de diagnostic
               </Button>
               <PathologyDetailDialog
                 detail={cncbDiagnostic}
@@ -523,7 +625,7 @@ function SelectionSummary({
             </div>
           ) : (
             <p className="border-t border-[#20362d]/10 pt-2 leading-5 text-[#607067]">
-              Aucun diagnostic n&apos;est associe a ce GUID.
+              Aucune pathologie enregistrée pour cet élément (hors Pset_DiagnosticCNCB).
             </p>
           )}
         </div>
@@ -559,7 +661,7 @@ function PathologyDetailDialog({
         <DialogHeader>
           <DialogTitle>{pathology.titreFiche}</DialogTitle>
           <DialogDescription>
-            {element.typeElement} - {element.niveau} - {element.ifcGuid}
+            {element.typeElement} · Niveau {element.niveau} · IfcGUID {element.ifcGuid}
           </DialogDescription>
         </DialogHeader>
         <div className="max-h-[calc(86vh-5rem)] space-y-4 overflow-y-auto p-4 text-xs">
@@ -588,12 +690,12 @@ function PathologyDetailDialog({
           </figure>
 
           <div className="grid gap-2 md:grid-cols-3">
-            <DetailMetric label="Fiche" value={pathology.ficheRef} />
-            <DetailMetric label="Gravite" value={`${pathology.gravite.niveau} - ${pathology.gravite.libelle}`} />
-            <DetailMetric label="Categorie IFC" value={pathology.categorieIfc} />
+            <DetailMetric label="Fiche de diagnostic" value={pathology.ficheRef} />
+            <DetailMetric label="Niveau de gravité" value={`${pathology.gravite.niveau} · ${pathology.gravite.libelle}`} />
+            <DetailMetric label="Catégorie IFC" value={pathology.categorieIfc} />
           </div>
 
-          <DetailSection title="Pathologie">
+          <DetailSection title="Type de pathologie">
             <p>{pathology.typePathologie}</p>
             <p className="mt-2 text-[#607067]">{pathology.description}</p>
           </DetailSection>
@@ -604,7 +706,7 @@ function PathologyDetailDialog({
 
           <DetailList title="Causes probables" items={pathology.causesProbables} />
           <DetailList title="Mesures curatives" items={pathology.mesuresCuratives} />
-          <DetailList title="Mesures preventives" items={pathology.mesuresPreventives} />
+          <DetailList title="Mesures préventives" items={pathology.mesuresPreventives} />
         </div>
       </DialogContent>
     </Dialog>

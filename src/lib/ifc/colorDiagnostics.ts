@@ -1,7 +1,7 @@
 import * as THREE from "three";
 import type { FragmentsModel } from "@thatopen/fragments";
 
-import elementsPathologiques from "../../../elements_pathologiques_cncb.json";
+import { cncbColoringEntries, type CncbColoringEntry } from "@/data/cncbDiagnostics";
 
 export type DiagnosticColoringResult = {
   total: number;
@@ -15,18 +15,10 @@ export type DiagnosticColoringResult = {
   unknown: number;
 };
 
-type CncbPathologicalElement = {
-  ifcGuid: string;
-  graviteRappel?: {
-    niveau?: number;
-    libelle?: string;
-  };
-};
-
 const diagnosticColors = {
-  critical: new THREE.Color("#7f1d1d"),
-  high: new THREE.Color("#d92d20"),
-  medium: new THREE.Color("#f59e0b"),
+  critical: new THREE.Color("#f50a0a"),
+  high: new THREE.Color("#f7ba0a"),
+  medium: new THREE.Color("#fffe95"),
   low: new THREE.Color("#16a34a"),
   unknown: new THREE.Color("#7c3aed"),
 };
@@ -41,8 +33,8 @@ export async function colorIfcDiagnosticZones(model: FragmentsModel): Promise<Di
     low: [],
     unknown: [],
   };
-  const elements = getCncbPathologicalElements();
-  const guids = elements.map((element) => element.ifcGuid);
+  const entries = cncbColoringEntries;
+  const guids = entries.map((entry) => entry.ifcGuid);
   const localIds = await model.getLocalIdsByGuids(guids);
   let unmatched = 0;
 
@@ -54,7 +46,7 @@ export async function colorIfcDiagnosticZones(model: FragmentsModel): Promise<Di
       return;
     }
 
-    const bucket = getSeverityBucket(elements[index]);
+    const bucket = getSeverityBucket(entries[index]);
     buckets[bucket].push(localId);
   });
 
@@ -68,7 +60,7 @@ export async function colorIfcDiagnosticZones(model: FragmentsModel): Promise<Di
 
   return {
     total: matched,
-    expected: elements.length,
+    expected: entries.length,
     matched,
     unmatched,
     critical: buckets.critical.length,
@@ -79,24 +71,9 @@ export async function colorIfcDiagnosticZones(model: FragmentsModel): Promise<Di
   };
 }
 
-function getCncbPathologicalElements(): CncbPathologicalElement[] {
-  const elements = (elementsPathologiques as { elements?: CncbPathologicalElement[] }).elements ?? [];
-  const uniqueElements = new Map<string, CncbPathologicalElement>();
-
-  for (const element of elements) {
-    if (!element.ifcGuid) {
-      continue;
-    }
-
-    uniqueElements.set(element.ifcGuid, element);
-  }
-
-  return [...uniqueElements.values()];
-}
-
-function getSeverityBucket(element: CncbPathologicalElement): SeverityBucket {
-  const level = element.graviteRappel?.niveau;
-  const severity = element.graviteRappel?.libelle?.toLowerCase() ?? "";
+function getSeverityBucket(entry: CncbColoringEntry): SeverityBucket {
+  const level = entry.niveau;
+  const severity = entry.libelle?.toLowerCase() ?? "";
 
   if (level === 4 || severity.includes("critique")) {
     return "critical";
